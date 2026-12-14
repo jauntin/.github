@@ -13,7 +13,14 @@
 
 ### Demo
 
-<!-- api docs, images, or other useful info. Anything to give the reviewer context on what is happening -->
+<!-- Every PR has a demo. Show the result so a reviewer can see it works without running it. -->
+<!-- UI or workflow change: a screenshot of each step, with a one-line caption. Show before and after when something changed. -->
+<!-- API change: the request and response, in a code block. -->
+<!-- Job, command, import or export: the command and its output, or the file it produced. -->
+<!-- No intended change (refactor, dependency, config): show that the affected behaviour still works, the same way as above. -->
+<!-- Keep it short. Put long output in <details> or attached files. -->
+<!-- Do not list tests, lint, builds or "checked in Chrome". CI already shows checks, and a claim is not a demo. -->
+<!-- If you could not attach screenshots, say so. Do not replace them with test results. -->
 
 ### Manual testing instructions
 
